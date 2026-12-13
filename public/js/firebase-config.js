@@ -16,3 +16,15 @@ export const firebaseConfig = {
   messagingSenderId: "1066059268783",
   appId: "1:1066059268783:web:230e69e50e662a5d0c4a5a"
 };
+
+// ---------------------------------------------------------------------------
+// App Check (required because Firestore enforcement is ON)
+// siteKey:  the reCAPTCHA site key you registered in App Check → Apps.
+// provider: "enterprise" for reCAPTCHA Enterprise, "v3" for reCAPTCHA v3.
+// debugToken: optional — paste a registered debug token for localhost.
+// ---------------------------------------------------------------------------
+export const appCheckConfig = {
+  siteKey: "6Lc84EYuAAAAAHSrf1JbXR6cQJd5A340bmwiuSUI",
+  provider: "enterprise",
+  debugToken: "",
+};
